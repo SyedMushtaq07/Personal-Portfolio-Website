@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Syed Mushtaq Ahamed</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-inner">
+
+  <nav class="navbar" id="navbar">
+    <a class="nav-logo" href="index.html">SMA</a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="skills.html" class="nav-link">Skills</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-label reveal">Get In Touch</div>
+      <h1 class="page-hero-title reveal delay-1">Let's <em>connect</em></h1>
+      <p class="page-hero-sub reveal delay-2">Open to internships, collaborations, and interesting conversations.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Info -->
+        <div class="contact-info reveal">
+          <h2>Say Hello 👋</h2>
+          <p class="contact-intro">
+            Whether you have a project in mind, want to collaborate, or just want to talk tech — 
+            my inbox is always open. I'll get back to you as soon as I can!
+          </p>
+
+          <div class="contact-channels">
+            <a class="contact-channel" href="mailto:syedmushtaq957@gmail.com">
+              <div class="channel-icon">✉️</div>
+              <div>
+                <div class="channel-label">Email</div>
+                <div class="channel-val">syedmushtaq957@gmail.com</div>
+              </div>
+            </a>
+            <a class="contact-channel" href="mailto:23691A2886@mits.ac.in">
+              <div class="channel-icon">🎓</div>
+              <div>
+                <div class="channel-label">College Email</div>
+                <div class="channel-val">23691A2886@mits.ac.in</div>
+              </div>
+            </a>
+            <a class="contact-channel" href="https://www.linkedin.com/in/mushtaq-syed-ba0b89260" target="_blank" rel="noopener">
+              <div class="channel-icon">💼</div>
+              <div>
+                <div class="channel-label">LinkedIn</div>
+                <div class="channel-val">mushtaq-syed-ba0b89260</div>
+              </div>
+            </a>
+            <div class="contact-channel">
+              <div class="channel-icon">📞</div>
+              <div>
+                <div class="channel-label">Phone</div>
+                <div class="channel-val">+91 8309667680</div>
+              </div>
+            </div>
+            <div class="contact-channel">
+              <div class="channel-icon">📍</div>
+              <div>
+                <div class="channel-label">Location</div>
+                <div class="channel-val">Guntakal, Andhra Pradesh — 515801</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="availability-badge">
+            <span class="dot-pulse"></span>
+            Available for internships &amp; collaborations
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="contact-form-wrap reveal delay-2">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" placeholder="Your first name" required/>
+                <span class="form-error" id="fname-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Your last name"/>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required/>
+              <span class="form-error" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a topic…</option>
+                <option value="internship">Internship Opportunity</option>
+                <option value="collaboration">Project Collaboration</option>
+                <option value="gamedev">Game Development</option>
+                <option value="webdev">Web Development</option>
+                <option value="general">General Inquiry</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error" id="subject-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea…" required></textarea>
+              <span class="form-error" id="message-error"></span>
+              <span class="char-count" id="char-count">0 / 500</span>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" id="submit-btn">
+              <span id="btn-text">Send Message</span>
+              <span class="btn-icon">→</span>
+            </button>
+
+            <div class="form-success hidden" id="form-success">
+              <span>✅</span>
+              <div>
+                <strong>Message sent!</strong>
+                <p>Thanks for reaching out — I'll reply within 24–48 hours.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section bg-alt">
+    <div class="container">
+      <div class="section-label reveal">Common Questions</div>
+      <h2 class="section-title reveal delay-1">FAQ</h2>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">Are you open to internships?</button>
+          <div class="faq-a">
+            <p>Yes! I'm actively looking for internship opportunities in game development, web development, or software engineering. Feel free to reach out with any opportunities.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal delay-1">
+          <button class="faq-q" aria-expanded="false">What kind of projects do you take on?</button>
+          <div class="faq-a">
+            <p>I love working on game development projects (Unity/C#), web apps, educational tech, and any creative coding challenges. If it sounds interesting, let's talk!</p>
+          </div>
+        </div>
+        <div class="faq-item reveal delay-2">
+          <button class="faq-q" aria-expanded="false">How quickly do you respond?</button>
+          <div class="faq-a">
+            <p>I typically respond within 24–48 hours. For urgent matters, phone is the fastest way to reach me.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal delay-3">
+          <button class="faq-q" aria-expanded="false">Are you open to remote collaboration?</button>
+          <div class="faq-a">
+            <p>Absolutely. I'm comfortable with remote collaboration tools and have experience working in team settings both in-person and online.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2025 Syed Mushtaq Ahamed</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mushtaq-syed-ba0b89260" target="_blank">LinkedIn</a>
+        <a href="mailto:syedmushtaq957@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
